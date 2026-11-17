@@ -10,6 +10,7 @@ Convierto datos en decisiones: automatizo la preparación de bases y procesos, m
 * Stata
 * Power BI
 * Excel (VBA, Solver)
+* n8n
 * LaTeX
 
 ## Contacto
