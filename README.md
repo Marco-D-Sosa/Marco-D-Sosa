@@ -1,8 +1,6 @@
 # Hola, soy Marco 👋
 
-**Estudiante avanzado de Economía (UNLP), a una materia de graduarme.**
-
-Convierto datos en decisiones: automatizo la preparación de bases y procesos, modelo precios y escenarios, y comunico los resultados con claridad.
+**Economista de la UNLP.** Convierto datos en decisiones: automatizo la preparación de bases y procesos, modelo precios y escenarios, y comunico los resultados con claridad.
 
 ## Herramientas
 * Python
