@@ -5,10 +5,10 @@
 ## Herramientas
 * Python
 * SQL
-* Stata
-* Power BI
+* Power BI (DAX)
 * Excel (VBA, Solver)
 * n8n
+* Stata
 * LaTeX
 
 ## Contacto
